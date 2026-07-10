@@ -1,6 +1,31 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Taktline AI
 
-## Getting Started
+Taktline is an interactive construction supply-chain command centre built for Track 2 of the Kaya AI India Hackathon 2026. It predicts material readiness risk, explains the evidence behind each forecast and helps project teams choose and launch recovery plans.
+
+The current prototype includes a real server-side forecasting core: 20,000 evidence-conditioned Monte Carlo scenarios, P10/P50/P90 arrival dates and counterfactual recovery plans ranked by expected project cost.
+
+## Start the prototype
+
+```bash
+npm install
+npm run dev
+```
+
+Open `http://localhost:3000`.
+
+## Recommended demo path
+
+1. Open the curtain-wall package in the risk queue.
+2. Select **Inspect 6 evidence signals**.
+3. Open **Review recovery plan** and compare the three options.
+4. Select the split-delivery plan and launch the recovery workflow.
+5. Open **Ask Taktline** and use one of the suggested questions.
+
+## Submission materials
+
+The written proposal, slide deck, research dossier, model card and two-minute video script are in the `submission` folder. Replace the team placeholders before submitting.
+
+## Development
 
 First, run the development server:
 
